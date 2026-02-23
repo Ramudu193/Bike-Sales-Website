@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* ===== COLOR VARIABLES ===== */
+        :root {
+            --bg-color: #f9f9f9;
+            --text-color: black;
+            --primary-color: #00bcd4;
+            --secondary-color: black;
+            --card-bg: #fff;
+        }
+        body.dark-mode {
+            --bg-color: white;
+            --text-color: #eee;
+            --primary-color: #00bcd4;
+            --secondary-color: white;
+            --card-bg: white;
+        }
+
+        /* ===== GLOBAL ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        /* ===== Navbar ===== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: gray;
+            color: var(--text-color);
+            padding: 15px 30px;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links a {
+            color: var(--text-color);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .dark-toggle {
+            background: transparent;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: var(--text-color);
+            transition: transform 0.3s ease;
+        }
+        .dark-toggle:hover {
+            transform: rotate(20deg);
+        }
+
+        /* ===== Hero Section ===== */
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('images/bg.jpg') no-repeat center center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 0 20px;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+        }
+        .hero span {
+            color: var(--primary-color);
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            background: var(--primary-color);
+            color: #fff;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+        .btn:hover {
+            background: #0097a7;
+        }
+
+        /* Typing effect */
+        #typing-text {
+            border-right: 3px solid var(--primary-color);
+            white-space: nowrap;
+            overflow: hidden;
+            display: inline-block;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        /* ===== Skills ===== */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .skill {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: transform 0.3s ease;
+        }
+        .skill:hover {
+            transform: scale(1.05);
+        }
+
+        /* ===== Projects ===== */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card a {
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+
+        /* ===== Contact Form ===== */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+        .contact-form input, .contact-form textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background: var(--card-bg);
+            color: var(--text-color);
+        }
+        .contact-form button {
+            border: none;
+            cursor: pointer;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: white;
+            color: gray;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        /* ===== FADE-IN ANIMATION ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                background: var(--secondary-color);
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Ramudu Gurrapu</h1>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="darkModeToggle" class="dark-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero fade-in">
+        <div class="hero-text">
+            <h2>Hi, I’m <span>Ramudu Gurrapu</span></h2>
+            <p><span id="typing-text"></span></p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section fade-in">
+        <h2 class="section-title">About Me</h2>
+        <p>I am a Computer Science Engineering student with skills in Java, MySQL, HTML, CSS, and problem-solving. I create responsive, user-friendly websites and applications that make a difference.</p>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section fade-in">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">Java</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">JavaScript</div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section fade-in">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>PG Community Platform</h3>
+                <p>A web app that connects PG customers and ensures promised services are delivered.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Spam Classification (RNN)</h3>
+                <p>ML project that classifies spam messages using recurrent neural networks.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section fade-in">
+        <h2 class="section-title">Contact Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2025 Ramudu Gurrapu. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Fade-in animation
+        const fadeEls = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.2 });
+        fadeEls.forEach(el => observer.observe(el));
+
+        // Dark mode toggle
+        const toggleBtn = document.getElementById('darkModeToggle');
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            toggleBtn.textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+        });
+
+        // Typing animation
+        const typingText = document.getElementById("typing-text");
+        const words = ["Full Stack Developer", "Java Enthusiast", "Problem Solver"];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeEffect() {
+            const currentWord = words[wordIndex];
+            if (isDeleting) {
+                typingText.textContent = currentWord.substring(0, charIndex--);
+            } else {
+                typingText.textContent = currentWord.substring(0, charIndex++);
+            }
+            let typeSpeed = isDeleting ? 80 : 120;
+            if (!isDeleting && charIndex === currentWord.length) {
+                typeSpeed = 1500;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                typeSpeed = 300;
+            }
+            setTimeout(typeEffect, typeSpeed);
+        }
+        typeEffect();
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Loosely Typed Example</title>
+    </head>
+    <body>
+        <script>
+        // let x=10;
+        // x="name";
+        // x = 3.24;
+        // x=true;
+        // document.write(x);
+            let a = "10";     // a is a string
+            let b = 5;        // b is a number
+
+            // JavaScript automatically converts types when doing operations
+            console.log(a + b); // "105" → String + Number → both become string
+            console.log(a - b); // 5 → String "10" converted to Number → 10 - 5 = 5
+            console.log(a * b); // 50 → String "10" converted to Number
+            console.log(a / b); // 2 → String "10" converted to Number
+
+            // Another example of coercion
+            console.log(true + 1);   // 2 → true becomes 1
+            console.log(false + 1);  // 1 → false becomes 0
+            console.log("5" == 5);   // true → values compared after type conversion
+            console.log("5" === 5);  // false → strict equality (no type conversion)
+        </script>
+    </body>
+</html>

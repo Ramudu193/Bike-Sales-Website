@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener</title>
+</head>
+<body>
+    <div id="myButton">
+        This is mouse event example
+    </div>
+
+    <script>
+        // ✅ Remove '#' when using getElementById
+        const x = document.getElementById("myButton");
+
+        // ✅ Attach the event listener separately
+        x.addEventListener("click", () => {
+            console.log("Button Clicked");
+        });
+    </script>
+</body>
+</html>

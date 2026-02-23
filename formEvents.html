@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Form & Input Events
+        </title>
+    </head>
+    <body>
+        <h2>
+            Form & Input Events Demo
+        </h2>
+        <form id="myForm">
+            <label>Enter your name:</label>
+            <input type ="text" id="myInput" placeholder="Type something..."><br><br>
+            <button type="submit">Submit</button>
+            </form>
+            <script>
+                //For Submit
+                document.querySelector('#myForm').addEventListener('submit',(event) => {
+                    event.prevenDefault();
+                    console.log('Form submitted!');
+                });
+                //For Change
+                document.querySelector('#myInput').addEventListener('change',(event)=> {
+                    alert('Input changed to: ${event.target.value}');
+                });
+                //For Focus
+                document.querySelector('#myInput').addEventListener('focus',()=>{
+                    alert('input field focused!');
+                });
+                //Blue
+                document.querySelector('#myInput').addEventListener('blur',() => {
+                 console.log('input field lost focus');
+                });
+                //input
+                document.querySelector('#myInput').addEventListener('input', (event) => {
+                    console.log('Current value: ${event.target.value}');
+                });
+            </script>
+    </body>
+</html>

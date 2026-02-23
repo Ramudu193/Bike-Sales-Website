@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoxModel</title>
+    <style>
+        * {
+            margin: 0px;
+        }
+        .container{
+            width: 200px;
+            height: 50px;
+            border: 2px solid chartreuse;
+            margin: 20px 40px;
+            padding: 10px 30px 60px;
+        }
+        .ccontainer {
+            width: 100px;
+            height: 100px;
+            padding: 20px;
+            box-sizing: content-box;
+            border: 20px solid green;
+            margin: 30px;
+            text-align: justify;
+        }
+        .bcontainer {
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            box-sizing: border-box;
+            border: 20px solid brown;
+            margin: 30px;
+        }
+    </style>
+    </head>
+    <body>
+        <div class="container">content</div>
+        <div class="bcontainer">content in the box</div>
+        <div class="ccontainer">content inside the box</div>
+    </body>
+</html>

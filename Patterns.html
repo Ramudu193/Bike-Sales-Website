@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Patterns </title>
+    </head>
+    <body>
+        <form>
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone" pattern="^\d{3}-\d{3}-\d{4}$" title="Format 123-456-7890" required>
+        </form><br>
+
+        <label for="phone">Alternate Phone Number:</label>
+        <input type="text" id="phone" name="phone" pattern="^+[9]{1}[1]{1} \d{3}-\d{3}-\d{4}$" required><br><br>
+
+        <label for="name">First Name:</label>
+        <input type="text" id="name" name="firstName" pattern="^[A-Z]{1}[a-z]{1,50}$"
+        title="Fill the form with atleast 50 characters" required><br><br>
+        <input type="Submit">
+
+    </body>
+</html>

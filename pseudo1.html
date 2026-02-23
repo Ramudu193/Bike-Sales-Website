@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>pseudo class element</title>
+      <style>
+        pre::first-line {
+            background-color:red;
+        }
+        p::first-letter {
+            font-size: 2em;
+            color:blue;
+            font-weight: bold;
+        }
+        input::placeholder {
+            color: gray;
+            font-style: italic;
+        }
+      </style>
+    </head>
+    <body>
+        <pre>Born on 23 January 1897 in Cuttack, Odisha.
+            Also called "Netaji", he was a brave and 
+            influential leader in India’s freedom struggle.
+            Give me blood, and I will give you freedom
+        </pre>
+        <p>
+            Remembered as a hero of India's independence movement.
+His birthday, January 23, is celebrated as "Parakram Diwas" (Day of Valor) in India.
+        </p>
+        <input type="text" placeholder="Enter your name">
+    </body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="In">
+    <head>
+        <title>Pseudo Class</title>
+        <style>
+        .button {
+            padding: 20px 40px;
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: white;
+            color: black;
+        }
+        input {
+            padding: 10px;
+            border: 2px solid gray;
+        }
+        input:focus {
+            background-color: lightgreen;
+        }
+        th,td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+        tr:nth-child(4) {   
+            background-color: red;
+        }
+        tr:nth-child(odd) {
+            background-color: rebeccapurple;
+        }
+        a {
+        color: blue;
+        }
+        a:active {
+            color: red;
+        }
+        a {
+            color: greenyellow;
+        }
+        a:visited {
+            color:brown;
+        }
+        div {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid gray;
+        } 
+        .container div:first-child {
+            font-weight: bold;
+            background-color: lightcoral;
+        }
+        .content p {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid gray;
+        }
+       .content p:last-child {
+        font-size: 1.2em;
+        background-color: lightgoldenrodyellow;
+       }
+       .devil {
+        padding: 10px;
+        margin: 10px;
+        border: 1px solid gray;
+       }
+       .devil p:only-child {
+        background-color: lightseagreen;
+        text-align: center;
+        font-weight: bold;
+       }
+       .highlight {
+        background-color:yellow;
+        color:black;
+       }
+       pre:not(.highlight) {
+        background-color:bisque;
+        color: white;
+       }
+       label {
+        display: inline-block;
+        padding:10px 20px;
+        background-color: lightcyan;
+        border-radius: 5px;
+       }
+       input [type="TickBox"]:checked + label {
+        background-color:aqua;
+        color:white;
+       }
+       input:disabled {
+        background-color:aliceblue;
+       }
+       input:enabled {
+        background-color: red;
+        border: 2px solid blue;
+       }
+        </style>
+    </head>
+    <body>
+    <button class="button">Hover over me</button>
+    <br><br>
+    <input type="text" placeholder="Focus on Me"><br><br>
+    <table>
+        <tr><td>Row 1</td></tr>
+        <tr><td>Row 2</td></tr>
+        <tr><td>Row 3</td></tr>
+        <tr><td>Row 4</td></tr>
+    </table><br>
+    <a href="#">Click Me!</a><br><br>
+    <a href="www.google.com">Click Here</a><br><br>
+    <div class="container">
+        <div>First Child Element</div>
+        <div>Second Child Element</div>
+        <div>Third Child Element</div>
+    </div>
+    <div class="content">
+        <p>paragraph 1</p>
+        <p>Paragraph 2</p>
+        <p>Paragraph 3</p>
+        <p>Paragraph 4</p>
+    </div>
+    <div class="devil">
+        <p>This is the only child</p>
+    </div>
+    <div class="dark">
+        <p>First child</p>
+        <p>Second child</p>
+    </div><br>
+   <pre class="highlight">
+        I am going
+        to Win physically,
+        going to Win
+        mentally.
+    </pre>
+    <pre>
+        I am going
+        to Win physically,
+        going to Win
+        mentally.
+    </pre>
+    <input type="TickBox" id="Tickbox">
+    <label for="TickBox">TickBox</label><br><br>
+    <input type="text" value="I am Enabled"><br><br>
+    <input type="text"  value="I am disabled">
+    </body>
+</html>

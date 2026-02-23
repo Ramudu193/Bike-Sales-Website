@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM  Example</title>
+</head>
+<body>
+    <h1 id="heading">Hello Student</h1>
+    <p class="para">This is a paragraph</p>
+    <p class="para">This is a paragraph</p>
+    <p class="para">This is a paragraph</p>
+    <ul>
+        <li>item</li>
+        <li>item</li>
+    </ul>
+    <button onclick="changeText()">click Me</button>
+    <script>
+        documrnt.getElementById("heading").innerText = "Hello";
+        p = document.querySelectorAll("p");
+        p.forEach((p)=>(p.style.color="red"));
+        function changeText() {
+            b = document.querySelector("p");
+            b.style.color="white";
+            b.style.background = "black";
+        }
+    </script>
+</html>
+</body>

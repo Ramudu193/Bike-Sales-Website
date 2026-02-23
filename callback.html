@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Call back functions</title>
+    </head>
+    <body>
+        <script>
+            //HOF - accepting function as an argument 
+            function x(callback) {
+                var a = 10;
+                callback(a);
+            }
+            x(function y(a) {
+                consolo.log(a);
+            });
+            function x() {
+                var a = 10;
+                return function y(){
+                    console.log(a);
+                }
+            }
+            var z = x();
+            console.log(z);
+            z();
+        </script>
+    </body>
+</html>

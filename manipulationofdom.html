@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulation of DOM Function</title>
+</head>
+<body>
+    <div>
+        <h1>This is a heading</h1>
+    </div>
+
+    <div class="btn">
+        This is for changing the style of the text
+    </div>
+
+    <div>
+        <ul>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+    </div>
+
+    <!-- ✅ Removed extra “>” -->
+    <div class="domexample">
+        This is a class selector
+    </div>
+
+    <script>
+        // ✅ Select the h1 element
+        const heading = document.querySelector("h1");
+
+        // ✅ Change text content
+        heading.textContent = "Welcome to Dynamic Webpages!";
+        console.log(heading);
+
+        // ✅ Change inner HTML with correct syntax
+        heading.innerHTML = "Welcome to <span style='color: blue;'>JavaScript</span>";
+        console.log(heading);
+
+        // ✅ Change style using JS
+        const button = document.querySelector(".btn");
+        button.style.color = "red";
+        button.style.backgroundColor = "green";
+        button.style.fontSize = "20px";
+        console.log(button);
+
+        // ✅ Correct variable names for list
+        const list = document.querySelector("ul");
+        const newItem = document.createElement("li");
+        newItem.textContent = "New Item";
+        list.appendChild(newItem);
+
+        const firstItem = list.querySelector("li");
+        list.removeChild(firstItem);
+        console.log(list);
+
+        // ✅ Correct class selector (added dot before class name)
+        const card = document.querySelector(".domexample");
+
+        // ✅ Add a highlight class (spelling fixed)
+        card.classList.add("highlight");
+        console.log(card);
+
+        // ✅ Remove the highlight class
+        card.classList.remove("highlight");
+        console.log(card);
+
+        // ✅ Check if the element has the class
+        console.log(card.classList.contains("highlight"));
+    </script>
+</body>
+</html>

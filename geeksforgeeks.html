@@ -1,0 +1,71 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Structure Example</title>
+    <style>
+        form {
+            width: 300px;
+            font-family: Arial;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, button {
+            width: 100%;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="#" method="post">
+
+    <!-- Text Input -->
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" 
+           placeholder="Enter your name" required>
+
+    <!-- Email Input -->
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" 
+           placeholder="example@gmail.com" required>
+
+    <!-- Password Input -->
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" 
+           required>
+
+    <!-- Number Input -->
+    <label for="age">Age</label>
+    <input type="number" id="age" name="age" min="18" required>
+
+    <!-- Readonly -->
+    <label for="country">Country</label>
+    <input type="text" id="country" value="India" readonly>
+
+    <!-- Disabled -->
+    <label for="role">Role</label>
+    <input type="text" id="role" value="Student" disabled>
+
+    <!-- Radio Buttons -->
+    <label>Gender</label>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female
+
+    <!-- Checkbox -->
+    <label>
+        <input type="checkbox" required> I agree to the terms
+    </label>
+
+    <!-- Submit -->
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
+```

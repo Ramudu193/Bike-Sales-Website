@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lag="en">
+    <head>
+        <title>Practice</title>
+        <style>
+            /* Group Selector */
+            h1,h2,h3, p {
+                font-style:italic;
+            }
+            /* Universal Selector */
+            * {
+                color:aquamarine;
+                background-color:black;
+            }
+            /* Tag Selector */
+            h1 {
+                font-size: 80px;
+                font-family: cursive;
+            } 
+            /* ID Selector */
+            #unique {
+                    color: yellow;
+                    text-decoration: underline;
+                    text-align: center;
+                 }
+            /* Class Selector */
+            .ypara {
+                color: red;
+                background-color:blue;
+            }
+            /* ID Selector */
+            #one {
+                font-size: 80px;
+            }
+            #alone {
+                text-transform: uppercase;
+            }
+            .uppercase {
+                text-transform: uppercase;
+            }
+            .ego {
+                color: brown;
+                text-align: center;
+            }
+            .title {
+                text-transform: uppercase;
+            }
+            .pass {
+                text-transform: lowercase;
+                text-align: center;
+            }
+            #king {
+                background-color: yellowgreen;
+                text-align: center;
+                width: 50%;
+                height: 50%;
+                font-family: cursive;
+            }
+            /* Input selector */
+            input[type="text"] {
+                background-color:aliceblue;
+            }
+            /*decendent selector */
+            div h5 {
+                color:azure;
+                font-size: 20px;
+            }
+            /* decendent selector with one chosen from multiple */
+            div p {
+                color:bisque;
+                font-size: 50px;
+            }
+            /* using child selector */
+             ul > li {
+                list-style-type: circle;
+                color: red;
+             }
+             ol > li {
+                list-style-type: circle;
+                color: blue;
+             }
+            /*Adjacent siblling */
+            h2 + p {
+                color: lightskyblue;
+                font-style: italic;
+            }
+            /* Group sibling */
+            h3 ~ p {
+                color:yellow;
+                font-size: 30px;
+
+            }
+        </style>
+        </head>
+        <body>
+                <h1 id="unique">Heading 1</h1>
+                <p class="ypara uppercase">para 1</p>
+                <p class="ypara">para 2</p>
+                <p class="ypara">para 3</p>
+                <p class="ypara">para 4</p>
+                <p class="ypara">para 5</p>
+                <h1>Selector</h1>
+                <div>
+                    <h2>Heading 2</h2>
+                    <p>para 6</p>
+            </div>
+     <h2>Heading 3</h2>
+     <p>para 7</p>
+
+     <div id="one">
+        <h2>Heading 4</h2>
+        <p>para 9</p>
+        <p>para 10</p>
+        <p class="pass">I AM A WEB DEVELOPER</p>
+     </div>
+      <h1 class="title ego">I am Practicing CSS</h1>
+     <p>para6</p>
+     <div>
+        <pre id="king">The world is 
+  full of fascinating
+places</pre> </div>
+           <div>
+            <form id="name">Name: </form>
+            <input type="text" id="name" placeholder="plz fill the form"><br><br>
+            <button type="button">Submit</button>
+               </div>
+               
+            <div>
+                <h5>Decedent attribute</h5>
+                <h5>Decedent attribute</h5>
+            </div>
+            <div id="p">
+                <h5>Decendent attribute</h5>
+                <h5>Decendent attribute</h5>
+            </div>
+      <div>
+        <ul> 
+            <li>first direct child</li>
+            <li>seconf direct child</li>
+
+            <ol>
+                <li>This is a nested child</li>
+            </ol>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Adjacent sibling</h2>
+        <p>This paragraph comes directly after the h2 and will be styled</p>
+        <p>This paragraph comes after the another h2 and will also be styled</p>
+        <h2> Another heading</h2>
+        <p>This is another paragraph</p>
+        <div>
+            <p>This a paragraph</p>
+        </div>
+      </div>
+
+      <div>
+        <h3>Adjacent sibling</h3>
+        <p>This paragraph comes directly after the h2 and will be styled</p>
+        <p>This paragraph comes after the another h2 and will also be styled</p>
+        <h3> Another heading</h3>
+        <p>This is another paragraph</p>
+        <div>
+            <p>This a paragraph</p>
+    </body>
+</html>

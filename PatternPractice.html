@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Patterns</title>
+    </head>
+    <body>
+        <form>
+            <label for="mobile">Mobile Number</label><br><br>
+            <input type="tel" id = mobile name="mobile"
+            pattern ="[6-9]{1}[0-9]{9}"
+            maxlength="10"
+            title="Enter a valid 10-digit Indian mobile number starting with 6,7,8, or 9" required><br><br>
+
+            <?--Indian Code Mobile Number-->
+                <label for="mobile">Indian code mobile number</label><br><br>
+                <input type="tel" id="mobile" name="mobile"
+                pattern="\+91[-\s]?[6-9]{1}[0-9]{9}"
+                title="Enter a valid 10-digit Indian mobile number, optionally with +91" required><br><br>
+
+                <?--Naming Characters--> 
+                    <label for="name">Enter Your UserName</label><br><br>
+                    <input type="text" id="name" 
+                    pattern="^[A-Za-z]{0,49}$"
+                    title="Enter your name in uppercase or lowercase" required><br><br>
+
+                <?--Number Format  with 3 <digits-->
+                    <label for="mobile">Enter Mobile Number</label><br><br>
+                    <input type ="tel" id="mobile" name="mobile"
+                    pattern="^\d{3}-\d{3}-\d{4}$"
+                    title="Format 123-456-7890" required><br><br>
+
+               <?--Infinie characters <input-->
+               <label for="password">Enter Infinite inputs</label><br><br>
+               <input type="tel" id="password" name="password"
+               pattern=".{8,}" 
+               title="You can enter infinite number of characters" required><br><br>
+
+               <?--Strong Password-->
+               <label for="password">Enter password</label><br><br>
+               <input type="text" id="password" name="password"
+               pattern="^[A-Za-z\d@$!%*?&#]{8,}$">
+               <br><br>
+
+               <?---Email Pattern for gamana@kodnest.com-->
+               <label for="email">Email as per Company</label><br><br>
+               <input type="email" id="email" name="email"
+               pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" 
+               title="Format in john.doe+123@example-mail.com"   required><br><br>
+
+               <?--gamana@kodnest.com format for email-->
+               <label for="email">Email</label><br><br>
+               <input type="email" id="email" name="email"
+               pattern="^[A-Za-z\d._-]+@[A-Za-z]+\.[A-Za-z]{2,}&"
+               title="Format in gaman@kodnest.com" required autocomplete="off"><br><br>
+              <input type="Submit">
+        </form>
+    </body>
+</html>

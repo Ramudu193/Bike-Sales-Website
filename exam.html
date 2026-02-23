@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autofocus & Readonly Example</title>
+</head>
+<body>
+
+  <h2>HTML Form Demo</h2>
+
+  <form action="#" method="post">
+
+    <!-- Input with autofocus -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter your name" autofocus>
+    <br><br>
+
+    <!-- Input with readonly -->
+    <label for="userid">User ID:</label>
+    <input type="text" id="userid" value="Ramudu123" readonly>
+    <br><br>
+
+    <!-- Normal editable input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" placeholder="Enter your email">
+    <br><br>
+
+    <button type="submit">Submit</button> <br><br>
+
+    <label for="firstName">First Name:</label>
+    <input type="text" id="firstName" name="firstName"
+    pattern = "^(?=.*[a-z])(?=.*[A-Z])(?=.*/d)(?=."[@$!%*?&#])[A-Za-z\d@$!%*?&#]{12,}$")    title="First name should only contain letters and must be 1-50 characters long."
+    requires>
+    <input type="submit" value="Submit">
+  </form>
+
+</body>
+</html>

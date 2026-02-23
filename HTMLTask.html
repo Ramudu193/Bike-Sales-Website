@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Task</title>
+    </head>
+    <body>
+        <H1>HTML TASK on all ATTRIBUTES</H1>
+        <fieldset>
+            <legend><H3>Personal Details</H3></legend>
+        <table>
+            <form>
+                <tr>
+                    <td><label for="name">UserName* :</label></td>
+                   <td><input type="text" id="name" name="name" place="Enter your full Name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="age">Enter Your Age :</label>  </td>
+                    <td><input type="number" id="age" name="age" placeholder="Enter Your Age"></td>
+                </tr>
+                <tr>
+                    <td><label for="mail">Email :</label></td>
+                    <td><input type="Email" id="mail" name="nail" placeholder="Enter your valid Email" required> </td>
+                </tr>
+                <tr>
+                    <td><label for="pass">Enter Password :</label>  </td>
+                    <td> <input type="password" id="pass" name="pass" placeholder="Enter 6 digit password" required> </td>
+                </tr>
+                <tr>
+                    <td><label got="date">Enter joining date :</label> </td>
+                    <td><input type="date" id="date" name="date" required></td>
+                </tr>
+                <tr>
+                    <td><label for="week">Enter week : </label> </td>
+                    <td><input type="week" id="week" name="week" required </td>
+                </tr>
+                <tr>
+                    <td><label for="timer">Timer Setting :</label></td>
+                    <td><input type="time" id="timer" name="timer" </td>
+                </tr>
+                </table>
+                </form>
+            </fieldset>
+                <!-- Using Radio Button-->
+                 <fieldset>
+                    <legend><h3>Extra Details</h3></legend>
+                    <H3>Select Your Gender:</H3>
+                    <tr>
+                 <label>
+                    <td><input type="radio" name="gender" value="M" required>Male</td>
+                 </label>
+                 </tr><br>
+                 <tr>
+                 <label>
+                   <td><input type="radio" name="gender" value="F" required>Female</td>
+                 </label></tr><br>
+                 <tr>
+                 <label>
+                   <td><input type="radio" name="gender" value="O" required>Others</td>
+                 </label></tr><br><br>
+                 <!--Extra Details-->  
+                   <label for="url">LinkedIn Url:</label>
+                    <input type="url" id="url" name="url" placeholder="Please enter your linkedin url" required><br><br>
+                <!--Color--> 
+                <label>Select Color :</label>
+                <input type="color" <br><br>
+                <!--Checkbox-->
+                <H3> Web Development Skills:</H3>
+                    <label for="html">
+                        <input type="checkbox" id="html" name="html" value="hrml">HTML
+                    </label>
+                <br>
+                    <label for="css">
+                        <input type="checkbox" id="css" name="css" value="css">CSS
+                </label><br>
+                <label for="js">
+                    <input type="checkbox" id="js" name="JavaScript" value="JavaScript">Javascript
+                </label><br>
+                <label for="React"></label>
+                <input type="checkbox" id="React" name="react" value="React">React JS 
+                </fieldset> <br><br>
+                
+              <!--File-->
+              <label for="file">Upload file</label>
+              <input type="file" id="file" name="file" title="upload resume" accept=".pdf, .ppt"><br><br>
+             
+              <!--Range-->
+              <label>Rate Your HTML Skill</HTML:5></label>
+              <input type="range" min="1" max="10"><br><br>
+              
+              <!--DropList-->
+              <label for="opt">Select Skills:</label>
+              <select id="opt" name="skills">
+                <option value="html">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="Js">JavaScript</option>
+                <option value="REACT">REACT JS</option>
+              </select><br><br>
+
+              <!--TextArea-->
+              <H3>Write your Comment:</H3>
+              <label for="txt"></label>
+              <textarea rows="10" cols="50" id="txt" name="comments"> </textarea>       
+    </body>
+</html>

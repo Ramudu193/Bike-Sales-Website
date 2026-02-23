@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <Title>
+        DOM Examples
+    </Title>
+</head>
+<body>
+    <div id="first">
+        This is the heading<br>
+        this is also paragraph 
+    </div>
+    <div id="first">
+        This is a second id
+    </div>
+    <div id="first">
+        This is also a id selector
+    </div>
+    <div class = "second">
+        This is a class element<br>
+        this is also an class selector
+    </div>
+    <div >
+        <h1>This is a heading</h1>
+        <p>This is a paragraph</p>
+    </div>
+    <div>
+        <p>This is a para</p>
+        <p>This also a para</p>
+        <p>This also</p>
+    </div>
+    <script>
+        let x = document.getElementById("first");
+        console.log(x);
+        
+        let y = document.getElementByClassName("second")
+        console.log(y);
+        
+        let z = document.getElementByTagName("p")
+        console.log(z);
+
+        let w = document.querySelector("#first")
+        console.log(w);
+        </script>
+</body>
+</html>

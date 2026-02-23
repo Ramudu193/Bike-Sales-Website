@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Class List in JavaScript</title>
+        <style>
+            .highlight {
+                background-color: aquamarine;
+                color: red;
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="highlight">Welcome to JS</h1>
+
+        <button onclick="addhigh()">Add Highlight</button>
+        <button onclick="removehigh()">Remove Highlight</button>
+        <button onclick="togglehigh()">Toggle Highlight</button>
+        <button onclick="checkhigh()">Check Highlight</button>
+
+        <script>
+            // Select first element with class 'highlight'
+            let text = document.getElementsByClassName("highlight")[0];
+
+            function addhigh() {
+                text.classList.add("highlight");
+            }
+
+            function removehigh() {
+                text.classList.remove("highlight");
+            }
+
+            function togglehigh() {
+                text.classList.toggle("highlight");
+            }
+
+            function checkhigh() {
+                if (text.classList.contains("highlight")) {
+                    alert("Highlight class is applied");
+                } else {
+                    alert("Highlight class is not applied");
+                }
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Operators in java script</title>
+    </head>
+    <body>
+        <script>
+        document.writeln("Arithmati operaters");document.writeln("<br>");
+        let a = 10;
+        let b = 20;
+        document.writeln(a+b);document.writeln("<br>");
+        document.writeln(b-a);document.writeln("<br>");
+        document.writeln(a*b);document.writeln("<br>");
+        document.writeln(a/b);document.writeln("<br>");
+        document.writeln(b%a);document.writeln("<br>");
+        document.writeln(a**b);document.writeln("<br>");//exponentiation
+        document.writeln(a++);document.writeln("<br>");
+        document.writeln(a--);document.writeln("<br>");
+        document.writeln(++b);document.writeln("<br>");
+        document.writeln(--a);document.writeln("<br>");
+
+        document.writeln("Assignment operators");document.writeln("<br>");
+        let c = 10;
+        document.writeln(c);document.writeln("<br>");
+        document.writeln(c+=5);document.writeln("<br>");
+        document.writeln(c-=5);document.writeln("<br>");
+        document.writeln(c*=5);document.writeln("<br>");
+        document.writeln(c/=5);document.writeln("<br>");
+        document.writeln(c%=5);document.writeln("<br>");
+        document.writeln(c**=5);document.writeln("<br>");
+
+        document.writeln("Relational Operaors");document.writeln("<br>");
+        let m = 5;
+        let n = "5";
+        let o = 5;
+        document.writeln(m==n);document.writeln("<br>");//it will compares the values only
+        document.writeln(m===n);document.writeln("<br>");//it will compares the both values and datatypes
+        document.writeln(m!=n);document.writeln("<br>");
+        document.writeln(m<o);document.writeln("<br>");
+        document.writeln(m<=n);document.writeln("<br>");
+        document.writeln(m>o);document.writeln("<br>");
+        document.writeln(m>=o);document.writeln("<br>");
+
+        document.writeln("logical Operators");document.writeln("<br>");
+        let age = 18;
+        console.log(age,18 && age>29);//false
+        console.log(age>=18 || age>40);//true
+        console.log(age >20 && age<0);//false
+        
+        document.writeln("Ternary operator");document.writeln("<br>");
+        let num = 20;
+        let res = (num>=30) ? "false" : "true";
+        document.writeln(res);document.writeln("<br>");
+        let num1 = 25;
+        let result = (num1%2==0) ? "even" : "odd";
+        document.writeln(result);document.writeln("<br>");
+        let d = 25.45;
+        let operation = (d%2==0) ? "even" : "odd";
+        document.writeln(operation);document.writeln("<br>");
+        let s= 29;
+        let opp = (s%3 ==0) ? "even" : "odd";
+        document.writeln(opp);document.writeln("<br>");
+        let p = 30;
+        document.writeln(typeof(p));document.writeln("<br>");
+        let q = 45.33435;
+        document.writeln(typeof(q));document.writeln("<br>");
+        let r = true;
+        document.writeln(typeof(r));document.writeln("<br>");
+        let e = false;
+        document.writeln(typeof(e));document.writeln("<br>");
+        console.log(typeof("hello"));document.writeln("<br>");
+        console.log([1,2,3,4,5] instanceof Array);document.writeln("<br>");
+
+        console.log(123 instanceof Number);document.writeln("<br>");
+        console.log(new Number(123) instanceof Number);document.writeln("<br>");
+
+        console.log("hello" instanceof String);  // false (primitive, not object)
+console.log(new String("hello") instanceof String); // true (object created with new)
+console.log({} instanceof Object);  // true
+console.log(123 instanceof Number); // false (primitive)
+console.log(new Number(123) instanceof Number); // true
+
+     </script>
+    </body>
+</html>

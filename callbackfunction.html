@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Shop with Callbacks</title>
+</head>
+<body>
+  <h2>☕ Coffee Shop Simulation</h2>
+  <button onclick="startShop()">Start Shop</button>
+
+  <script>
+    // Higher-order function: takes callback (order function)
+    function takeOrder(orderCallback) {
+      console.log("Taking your order...");
+      orderCallback(); // execute the chosen order
+    }
+
+    // Another higher-order function: simulate welcome process
+    function welcome(customerName, nextCallback) {
+      console.log("Welcome to Java Coffee Shop, " + customerName + "!");
+      nextCallback(); // move to next step
+    }
+
+    // Callback functions (menu items)
+    function orderPasta() {
+      console.log("🍝 Your Pasta is ready!");
+    }
+
+    function orderPizza() {
+      console.log("🍕 Your Pizza is ready!");
+    }
+
+    function orderCoffee() {
+      console.log("☕ Your Coffee is ready!");
+    }
+
+    // Flow controller
+    function startShop() {
+      // Welcome → take order → prepare item
+      welcome("Ram", function() {
+        // You can swap orderCoffee with orderPizza/orderPasta
+        takeOrder(orderCoffee);
+        takeOrder(orderPizza);
+        takeOrder(orderPasta);
+      });
+    }
+  </script>
+</body>
+</html>
